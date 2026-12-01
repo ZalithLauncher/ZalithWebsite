@@ -6,31 +6,31 @@
       "name": "ZalithLauncher-2.9-arm64-v8a.apk",
       "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9/ZalithLauncher-2.9-arm64-v8a.apk",
       "size": "175.2 MB",
-      "download_count": 3764
+      "download_count": 17653
     },
     {
       "name": "ZalithLauncher-2.9-armeabi-v7a.apk",
       "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9/ZalithLauncher-2.9-armeabi-v7a.apk",
       "size": "167.7 MB",
-      "download_count": 88
+      "download_count": 462
     },
     {
       "name": "ZalithLauncher-2.9-x86.apk",
       "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9/ZalithLauncher-2.9-x86.apk",
       "size": "157.1 MB",
-      "download_count": 31
+      "download_count": 139
     },
     {
       "name": "ZalithLauncher-2.9-x86_64.apk",
       "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9/ZalithLauncher-2.9-x86_64.apk",
       "size": "180.8 MB",
-      "download_count": 39
+      "download_count": 166
     },
     {
       "name": "ZalithLauncher-2.9.apk",
       "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9/ZalithLauncher-2.9.apk",
       "size": "350 MB",
-      "download_count": 429
+      "download_count": 2239
     }
   ],
   "body": "## Updates:\r\n- #2245: The launcher now checks the device architecture on startup and refuses to enter if it doesn't match (by @MovTery)\r\n- #2258: Users are now prevented from selecting the external storage root directory when choosing a new game directory (by @MovTery)\r\n- #2259: Renderer information is now displayed in the game info when launching the game (by @MovTery)\r\n- #2265: Implemented natural fading at both ends of the marquee effect (by @MovTery)\r\n- #2285: Updated the built-in JRE environments (by @MovTery)\r\n  - `Internal-8`: 1.8.0_442 -> 1.8.0_482\r\n  - `Internal-17`: 17.0.10 -> 17.0.21.1\r\n  - `Internal-21`: 21.0.1 -> 21.0.13.1\r\n  - `Internal-25`: 25.0.5 -> 25.0.5.1\r\n- #2305: Added the Addon quick download feature (by @MovTery)\r\n- #2307: Refactored the player model library & optimized performance (by @MovTery)\r\n- #2322: Added the Note Weaver player, supporting playback of NBS note block music (by @MovTery)\r\n- #2324: Added a standalone \"Use System Vulkan Driver\" setting to version config (by @MovTery)\r\n\r\n## Refactors:\r\n- #2240: Split up settings persistence management & optimized game layout caching (by @MovTery)\r\n- #2239: Introduced Miuix overscroll effects (by @MovTery)\r\n- #2259: Renderer configuration is now loaded during the initialization phase before launching the game (by @MovTery)\r\n- #2251, #2270: Refactored the main interface layout, the player model is now permanently displayed (by @MovTery)\r\n- #2261: Initialization is now performed asynchronously when launching the game or running a Jar, no longer blocking the main thread (by @MovTery)\r\n- #2291, #2298: Optimized background blur performance and rendering compatibility (by @MovTery)\r\n- #2309: Removed ineffective surface-level refresh rate voting (by @MovTery)\r\n\r\n## Changes:\r\n- #2219: Adapted the welcome screen for watches and other small-screen devices (by @MovTery)\r\n- #2232: Adjusted the sponsorship amount display unit to CNY (by @MovTery)\r\n- #2242: The content manager now remembers the user's sort order (by @MovTery)\r\n- #2246: Adjusted the \"currently selected item\" UI element in lists to a capsule shape (by @MovTery)\r\n- #2266: Sortable components in the renderer config dialog now use drag-to-sort (by @MovTery)\r\n- #2272: Changed the assets download source to prioritize the official source, optimizing download speed (by @xc3qaq)\r\n- #2276: In the mod management screen, tapping the no-mod-loader warning bar now navigates to the \"Modify Version\" page (by @MovTery)\r\n- #2295: Adjusted the layout of the launcher welcome screen (by @MovTery)\r\n\r\n## Fixes:\r\n- #2233: The account manager wardrobe dialog exceeding the screen bounds on some devices (by @MovTery)\r\n- #2248: Launcher crash when the player model fails to load (by @MovTery)\r\n- #2258: When selecting a new game directory, the dialog not closing after creating a directory (by @MovTery)\r\n- #2271: The auto JRE selection feature crashing the launcher in specific scenarios (by @MovTery)\r\n- #2262: Run Jar mode now reuses frame buffers in the render loop, eliminating GC storms (by @MovTery)\r\n- #2274: An incompatibility warning is now shown for older game versions when SFPEW is disabled (by @MovTery)\r\n- #2275: Overly long author names in the Addon layouts causing UI misalignment (by @MovTery)\r\n- #2279: The NeoForge early loading window is now only disabled for potential Vulkan backends (by @MovTery)\r\n- #2286: Completed the missing shaderc SPV symbols in LWJGL 3.4.1 (by @MovTery)\r\n- #2292: Fixed busy-waiting in the GLFW frame rate limit wait (by @Eurya0x13)\r\n  - #2296: The frame rate limit wait now compensates for kernel wakeup delay, preventing frame rate loss (by @MovTery)\r\n- #2297: Trailing slash in the auth.mc-user.com server ID preventing the game from launching (by @MovTery)\r\n- #2301: Applied the fullscreen mechanism to all Dialog windows (by @MovTery)\r\n- #2300: Exposed the FFmpeg plugin to the game PATH under standard command names, fixing some mods being unable to use FFmpeg (by @MovTery)\r\n- #2306: Disabled Base64 intrinsics for game runtimes affected by CVE-2026-114938 (by @MovTery)\r\n- #2321: Fixed mod management state loss when entering from the main interface version card (by @MovTery)"
