@@ -1,37 +1,37 @@
 {
-  "latest_version": "2.9.1",
-  "release_date": "2026-12-05T13:24:26Z",
+  "latest_version": "2.9.2",
+  "release_date": "2026-12-06T11:16:27Z",
   "assets": [
     {
-      "name": "ZalithLauncher-2.9.1-arm64-v8a.apk",
-      "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.1/ZalithLauncher-2.9.1-arm64-v8a.apk",
+      "name": "ZalithLauncher-2.9.2-arm64-v8a.apk",
+      "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2-arm64-v8a.apk",
       "size": "175.3 MB",
-      "download_count": 6468
+      "download_count": 0
     },
     {
-      "name": "ZalithLauncher-2.9.1-armeabi-v7a.apk",
-      "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.1/ZalithLauncher-2.9.1-armeabi-v7a.apk",
+      "name": "ZalithLauncher-2.9.2-armeabi-v7a.apk",
+      "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2-armeabi-v7a.apk",
       "size": "167.7 MB",
-      "download_count": 168
+      "download_count": 0
     },
     {
-      "name": "ZalithLauncher-2.9.1-x86.apk",
-      "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.1/ZalithLauncher-2.9.1-x86.apk",
+      "name": "ZalithLauncher-2.9.2-x86.apk",
+      "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2-x86.apk",
       "size": "157.2 MB",
-      "download_count": 77
+      "download_count": 0
     },
     {
-      "name": "ZalithLauncher-2.9.1-x86_64.apk",
-      "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.1/ZalithLauncher-2.9.1-x86_64.apk",
+      "name": "ZalithLauncher-2.9.2-x86_64.apk",
+      "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2-x86_64.apk",
       "size": "180.9 MB",
-      "download_count": 83
+      "download_count": 0
     },
     {
-      "name": "ZalithLauncher-2.9.1.apk",
-      "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.1/ZalithLauncher-2.9.1.apk",
+      "name": "ZalithLauncher-2.9.2.apk",
+      "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2.apk",
       "size": "350.2 MB",
-      "download_count": 803
+      "download_count": 0
     }
   ],
-  "body": "## Updates:\r\n- #2353: Added Gitee mirror fallback for update checks and sponsor lists (by @MovTery)\r\n- #2365: Corrected 155 translations across 14 languages (by @MovTery)\r\n\r\n## Refactors:\r\n- #2344: Refactored account login error recognition to provide more useful information whenever possible (by @MovTery)\r\n- #2346: Routed GLFW calls to pojavexec through Functions function pointers (by @MovTery)\r\n\r\n## Changes:\r\n- #2358: Modpack export now uses the Create Document flow to generate modpacks (by @MovTery)\r\n\r\n## Fixes:\r\n- #2342: Narrowed the intent-filter for modpack imports (by @MovTery)\r\n- #2343: Button click events on the home page card toolbar not working (by @MovTery)\r\n- #2354: Improved JNA native library downloads and fallback handling (by @MovTery)\r\n- #2355: Dialog height exceeding the screen on some devices (by @MovTery)\r\n- #2356: Fall back to an available Java environment when the current one is missing or corrupted (by @MovTery)\r\n- #2363: Updated SDL and fixed JNI registration and device enumeration issues (by @MovTery)\r\n- #2366: Tasks could not be interrupted after a file download timed out in some scenarios (by @MovTery)\r\n- #2366: Enabled the BMCLAPI mirror for NeoForge support libraries (by @MovTery)\r\n- #2367: Images not refreshing after the image file changes in some scenarios (by @MovTery)"
+  "body": "## Updates:\r\n- #2377: Optimized player model rendering performance, prioritizing GPU rendering (by @MovTery)\r\n\r\n## Changes:\r\n- #2382: Adjusted the design of the input field suggestion list on the Addon download page (by @MovTery)\r\n- #2383: Adjusted the quick download button layout on the Addon favorites page (by @MovTery)\r\n\r\n## Fixes:\r\n- #2377: Player models unable to load high-resolution textures (by @MovTery)\r\n- #2378: Fixed timing issues during launcher initialization (by @MovTery)\r\n- #2380: Incorrect version icon display on the main interface in RTL layouts (by @MovTery)\r\n- #2381: Reverted the experimental changes in 2.9.1 that caused the game to crash on some systems (by @Lo-quee)"
 }
