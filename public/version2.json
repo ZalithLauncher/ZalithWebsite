@@ -6,31 +6,31 @@
       "name": "ZalithLauncher-2.9.2-arm64-v8a.apk",
       "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2-arm64-v8a.apk",
       "size": "175.3 MB",
-      "download_count": 8156
+      "download_count": 19542
     },
     {
       "name": "ZalithLauncher-2.9.2-armeabi-v7a.apk",
       "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2-armeabi-v7a.apk",
       "size": "167.7 MB",
-      "download_count": 208
+      "download_count": 527
     },
     {
       "name": "ZalithLauncher-2.9.2-x86.apk",
       "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2-x86.apk",
       "size": "157.2 MB",
-      "download_count": 91
+      "download_count": 195
     },
     {
       "name": "ZalithLauncher-2.9.2-x86_64.apk",
       "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2-x86_64.apk",
       "size": "180.9 MB",
-      "download_count": 96
+      "download_count": 206
     },
     {
       "name": "ZalithLauncher-2.9.2.apk",
       "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2.apk",
       "size": "350.2 MB",
-      "download_count": 936
+      "download_count": 2283
     }
   ],
   "body": "## Updates:\r\n- #2377: Optimized player model rendering performance, prioritizing GPU rendering (by @MovTery)\r\n\r\n## Changes:\r\n- #2382: Adjusted the design of the input field suggestion list on the Addon download page (by @MovTery)\r\n- #2383: Adjusted the quick download button layout on the Addon favorites page (by @MovTery)\r\n\r\n## Fixes:\r\n- #2377: Player models unable to load high-resolution textures (by @MovTery)\r\n- #2378: Fixed timing issues during launcher initialization (by @MovTery)\r\n- #2380: Incorrect version icon display on the main interface in RTL layouts (by @MovTery)\r\n- #2381: Reverted the experimental changes in 2.9.1 that caused the game to crash on some systems (by @Lo-quee)"
