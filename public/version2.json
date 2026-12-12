@@ -1,37 +1,37 @@
 {
-  "latest_version": "2.9.2",
-  "release_date": "2026-12-06T11:16:27Z",
+  "latest_version": "2.9.3",
+  "release_date": "2026-12-12T11:51:50Z",
   "assets": [
     {
-      "name": "ZalithLauncher-2.9.2-arm64-v8a.apk",
-      "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2-arm64-v8a.apk",
+      "name": "ZalithLauncher-2.9.3-arm64-v8a.apk",
+      "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.3/ZalithLauncher-2.9.3-arm64-v8a.apk",
       "size": "175.3 MB",
-      "download_count": 55107
+      "download_count": 35
     },
     {
-      "name": "ZalithLauncher-2.9.2-armeabi-v7a.apk",
-      "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2-armeabi-v7a.apk",
+      "name": "ZalithLauncher-2.9.3-armeabi-v7a.apk",
+      "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.3/ZalithLauncher-2.9.3-armeabi-v7a.apk",
       "size": "167.7 MB",
-      "download_count": 1765
+      "download_count": 6
     },
     {
-      "name": "ZalithLauncher-2.9.2-x86.apk",
-      "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2-x86.apk",
+      "name": "ZalithLauncher-2.9.3-x86.apk",
+      "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.3/ZalithLauncher-2.9.3-x86.apk",
       "size": "157.2 MB",
-      "download_count": 654
+      "download_count": 2
     },
     {
-      "name": "ZalithLauncher-2.9.2-x86_64.apk",
-      "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2-x86_64.apk",
+      "name": "ZalithLauncher-2.9.3-x86_64.apk",
+      "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.3/ZalithLauncher-2.9.3-x86_64.apk",
       "size": "180.9 MB",
-      "download_count": 590
+      "download_count": 6
     },
     {
-      "name": "ZalithLauncher-2.9.2.apk",
-      "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.2/ZalithLauncher-2.9.2.apk",
+      "name": "ZalithLauncher-2.9.3.apk",
+      "browser_download_url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/download/2.9.3/ZalithLauncher-2.9.3.apk",
       "size": "350.2 MB",
-      "download_count": 6641
+      "download_count": 12
     }
   ],
-  "body": "## Updates:\r\n- #2377: Optimized player model rendering performance, prioritizing GPU rendering (by @MovTery)\r\n\r\n## Changes:\r\n- #2382: Adjusted the design of the input field suggestion list on the Addon download page (by @MovTery)\r\n- #2383: Adjusted the quick download button layout on the Addon favorites page (by @MovTery)\r\n\r\n## Fixes:\r\n- #2377: Player models unable to load high-resolution textures (by @MovTery)\r\n- #2378: Fixed timing issues during launcher initialization (by @MovTery)\r\n- #2380: Incorrect version icon display on the main interface in RTL layouts (by @MovTery)\r\n- #2381: Reverted the experimental changes in 2.9.1 that caused the game to crash on some systems (by @Lo-quee)"
+  "body": "## Updates:\r\n- GP#2416: Added support for the PanVK custom Vulkan driver plugin (by @MovTery)\r\n\r\n## Refactors:\r\n- GP#2424: Reworked the content manager logic backend & minor operations no longer trigger full refreshes (by @MovTery)\r\n\r\n## Fixes:\r\n- GP#2400: Fixed SDL OpenGL ES context compatibility (by @MovTery)\r\n- GP#2401: Offline account UUIDs are no longer regenerated after changing the skin (by @MovTery)\r\n- GP#2421: Reverted the Compose BOM version to avoid multiple launcher issues (by @MovTery)"
 }
