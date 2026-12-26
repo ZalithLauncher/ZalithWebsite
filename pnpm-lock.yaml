@@ -16,6 +16,9 @@ importers:
 
   .:
     dependencies:
+      '@nbsjs/core':
+        specifier: 6.1.0
+        version: 6.1.0
       clsx:
         specifier: ^2.1.1
         version: 2.1.1
@@ -439,6 +442,10 @@ packages:
 
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
+
+  '@nbsjs/core@6.1.0':
+    resolution: {integrity: sha512-mc9Y810VOa2+ioKD/jNPsBsbWj0ZfGCWNlrbpFddgbjviXj2SIzfpuaWAFghe/rELHDYZZfWGkfx5TguTLk1Iw==}
+    engines: {node: '>=18'}
 
   '@oxc-project/types@0.148.0':
     resolution: {integrity: sha512-Nm4s/jB+4FpFsPhWGEC4h7rzksesmtnMXomo6rCMcg/b8zLQuOziRgkCS1fxDCXOlJB/6Q8oABOZ/OP6RIPj9A==}
@@ -1824,6 +1831,8 @@ snapshots:
       keyv: 5.6.0
 
   '@keyv/serialize@1.1.1': {}
+
+  '@nbsjs/core@6.1.0': {}
 
   '@oxc-project/types@0.148.0': {}
 

@@ -29,6 +29,10 @@ const ROUTES: Record<string, RouteMeta> = {
     title: '博客',
     description: '了解 Zalith Launcher 的最新动态、开发日志和教程文章。',
   },
+  '/tools': {
+    title: '工具',
+    description: 'Zalith Launcher 在线工具：NBS 音符盒音乐播放器、NBS 转换器（WAV / MIDI）与音频转 NBS。',
+  },
   '/privacy': {
     title: '隐私政策',
     description: '了解 Zalith Launcher 官方网站如何处理您的数据。',

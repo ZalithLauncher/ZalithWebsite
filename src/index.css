@@ -230,6 +230,30 @@ html {
   }
 }
 
+/* Music player equalizer bars */
+@keyframes eq-bounce {
+  0%,
+  100% {
+    height: 30%;
+  }
+  50% {
+    height: 100%;
+  }
+}
+
+.eq-bar {
+  height: 40%;
+  animation: eq-bounce 0.9s ease-in-out infinite;
+}
+
+.eq-bar-2 {
+  animation-delay: 0.15s;
+}
+
+.eq-bar-3 {
+  animation-delay: 0.3s;
+}
+
 /* Selection highlight using a brand color variant */
 ::selection {
   background-color: color-mix(in srgb, var(--brand) 30%, transparent);

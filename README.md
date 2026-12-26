@@ -26,10 +26,17 @@ pnpm preview    # 预览构建产物
 
 - `src/pages` — 页面组件
 - `src/components` — 通用组件（含下载页 `Download.tsx`）
+- `src/lib/nbs` — NBS 解析、Web Audio 合成、WAV/MIDI 转换、音频转 NBS 扒谱与播放调度（工具页 `/tools`）
 - `src/hooks/useLatestRelease.ts` — 版本与各镜像下载源数据获取
 - `src/i18n` — 多语言文案
 - `content/blog` — 博客 Markdown 源文件（由 `scripts/build-blog.ts` 构建）
-- `scripts` — 构建辅助脚本
+- `public/nbs` — 内置示例曲目（.nbs）
+- `scripts` — 构建辅助脚本（`generate-demo-nbs.ts` 用于生成内置示例曲目）
+
+## 实验性功能 / Experimental Features
+
+`/tools` 下的 NBS 播放器、NBS 转换器与音频转 NBS 为实验性功能，不代表稳定，欢迎提交 PR 或反馈问题。  
+_The NBS player, NBS converter and audio-to-NBS tool under `/tools` are experimental features, not guaranteed to be stable. PRs and feedback are welcome._
 
 ## 下载源说明 / Download Sources
 

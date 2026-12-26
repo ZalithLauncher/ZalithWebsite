@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect } from 'react';
-import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter as Router, Navigate, Routes, Route, useLocation } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import InAppBrowserNotice from './components/InAppBrowserNotice';
@@ -13,6 +13,7 @@ const PrivacyPage = lazy(() => import('./pages/PrivacyPage'));
 const TermsPage = lazy(() => import('./pages/TermsPage'));
 const BlogListPage = lazy(() => import('./pages/BlogListPage'));
 const BlogPostPage = lazy(() => import('./pages/BlogPostPage'));
+const ToolsPage = lazy(() => import('./pages/ToolsPage'));
 const NotFoundPage = lazy(() => import('./pages/NotFoundPage'));
 
 const ROUTE_META: Record<string, { zh: { title: string; description: string }; en: { title: string; description: string } }> = {
@@ -44,6 +45,16 @@ const ROUTE_META: Record<string, { zh: { title: string; description: string }; e
     en: {
       title: 'Blog',
       description: 'Latest updates, dev logs, and tutorials for Zalith Launcher.',
+    },
+  },
+  '/tools': {
+    zh: {
+      title: '工具',
+      description: 'Zalith Launcher 在线工具：NBS 音符盒音乐播放器、NBS 转换器（WAV / MIDI）与音频转 NBS。',
+    },
+    en: {
+      title: 'Tools',
+      description: 'Online tools for Zalith Launcher: an NBS note block music player, NBS converter (WAV / MIDI) and audio-to-NBS transcription.',
     },
   },
   '/privacy': {
@@ -112,6 +123,8 @@ const AppContent = () => {
             <Route path="/terms" element={<TermsPage />} />
             <Route path="/blog" element={<BlogListPage />} />
             <Route path="/blog/:slug" element={<BlogPostPage />} />
+            <Route path="/tools" element={<ToolsPage />} />
+            <Route path="/music" element={<Navigate to="/tools" replace />} />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </Suspense>
