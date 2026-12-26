@@ -16,6 +16,7 @@
     "build:route-html": "npx tsx scripts/build-route-html.ts"
   },
   "dependencies": {
+    "@nbsjs/core": "6.1.0",
     "clsx": "^2.1.1",
     "framer-motion": "^12.43.0",
     "glob": "^13.0.6",

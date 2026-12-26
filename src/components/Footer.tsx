@@ -24,6 +24,7 @@ const Footer = () => {
         { name: t('nav.home'), path: "/" },
         { name: t('common.downloadCenter'), path: "/download" },
         { name: t('nav.blog'), path: "/blog" },
+        { name: t('nav.tools'), path: "/tools" },
         { name: t('common.docs'), path: "https://docs.zalithlauncher.cn/docs/projects/zl2", external: true },
         { name: t('footer.githubOrg'), path: "https://github.com/ZalithLauncher", external: true },
       ]

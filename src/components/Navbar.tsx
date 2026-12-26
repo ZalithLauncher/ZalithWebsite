@@ -68,6 +68,7 @@ const Navbar = () => {
     { name: t('nav.features'), path: '/#features' },
     { name: t('nav.download'), path: '/download' },
     { name: t('nav.blog'), path: '/blog' },
+    { name: t('nav.tools'), path: '/tools' },
     { name: t('nav.docs'), path: 'https://docs.zalithlauncher.cn/docs/projects/zl2', external: true },
   ];
 
@@ -87,10 +88,10 @@ const Navbar = () => {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-16 items-center">
-          <Link to="/" className="flex items-center gap-2 group">
+          <Link to="/" className="flex items-center gap-2 group shrink-0">
             <img src="/zl_icon.webp" alt="Logo" className="w-8 h-8 rounded-lg shadow-sm group-hover:scale-110 transition-transform" />
             <div className="flex flex-col">
-              <span className="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-[var(--brand)] to-[var(--brand)] leading-none">
+              <span className="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-[var(--brand)] to-[var(--brand)] leading-none whitespace-nowrap">
                 Zalith Launcher
               </span>
               <span className="text-[10px] font-medium text-[var(--brand)] opacity-70 tracking-widest uppercase mt-0.5">
@@ -100,7 +101,7 @@ const Navbar = () => {
           </Link>
 
           {/* Desktop Menu */}
-          <div className="hidden md:flex items-center gap-8">
+          <div className="hidden lg:flex items-center gap-8">
             {navLinks.map((link) => {
               const isActive = !link.external && location.pathname === link.path;
               return link.external ? (
@@ -142,7 +143,7 @@ const Navbar = () => {
               aria-label={t('common.switchLanguage')}
             >
               <Globe size={18} />
-              <span className="text-xs font-bold uppercase">{i18n.language.startsWith('zh') ? 'EN' : '中文'}</span>
+              <span className="text-xs font-bold uppercase whitespace-nowrap">{i18n.language.startsWith('zh') ? 'EN' : '中文'}</span>
             </button>
 
             <button
@@ -163,7 +164,7 @@ const Navbar = () => {
           </div>
 
           {/* Mobile Menu Button */}
-          <div className="md:hidden flex items-center gap-4">
+          <div className="lg:hidden flex items-center gap-4">
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               className="p-2 rounded-full text-[var(--text-1)]"
@@ -189,7 +190,7 @@ const Navbar = () => {
           exit={{ opacity: 0 }}
           transition={{ duration: 0.25 }}
           onClick={() => setIsMenuOpen(false)}
-          className="md:hidden fixed inset-0 z-[90] bg-black/45 backdrop-blur-sm"
+          className="lg:hidden fixed inset-0 z-[90] bg-black/45 backdrop-blur-sm"
         />,
         <motion.div
           key="drawer-panel"
@@ -197,7 +198,7 @@ const Navbar = () => {
           animate={{ x: 0 }}
           exit={{ x: '100%' }}
           transition={{ type: 'tween', duration: 0.3, ease: [0.32, 0.72, 0, 1] }}
-          className="md:hidden fixed top-0 right-0 bottom-0 z-[95] w-[80%] max-w-xs bg-[var(--bg)]/95 backdrop-blur-xl border-l border-[var(--divider)]/20 shadow-2xl shadow-black/25 flex flex-col"
+          className="lg:hidden fixed top-0 right-0 bottom-0 z-[95] w-[80%] max-w-xs bg-[var(--bg)]/95 backdrop-blur-xl border-l border-[var(--divider)]/20 shadow-2xl shadow-black/25 flex flex-col"
         >
           <div className="flex-1 overflow-y-auto px-6 pt-24 pb-6">
             {navLinks.map((link) =>
